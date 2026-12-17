@@ -1,4 +1,7 @@
 # Monte Carlo Financial Risk Simulator
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rsitorus7/monte-carlo-financial-risk/blob/main/monte_carlo_risk.ipynb)
+
 A quantitative finance project exploring financial downside risk through Monte Carlo simulation and Geometric Brownian Motion (GBM).
 
 ## Overview
@@ -44,6 +47,26 @@ Under the baseline model:
 | 50% | 53.95% | $57.99 | $65.42 |
 
 Increasing market volatility resulted in higher estimated downside risk, even when the annual drift remained constant.
+
+## Simulation Results
+
+### Monte Carlo Stock Price Trajectories
+
+100 representative price paths from 10,000 simulated scenarios over 252 trading days.
+
+![Monte Carlo Stock Price Simulation](monte_carlo_paths.png)
+
+### Profit and Loss Distribution
+
+Distribution of simulated financial outcomes, highlighting the 95% VaR and Expected Shortfall thresholds.
+
+![Profit and Loss Distribution](profit_loss_distribution.png)
+
+### Volatility Sensitivity Analysis
+
+Comparison of downside risk across five annual volatility assumptions, ranging from 10% to 50%.
+
+![Volatility Sensitivity Analysis](volatility_sensitivity.png)
 
 ## Technologies
 
